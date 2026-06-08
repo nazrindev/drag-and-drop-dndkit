@@ -1,0 +1,19 @@
+.input {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.input-field {
+  width: 350px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: 1px solid #000;
+}
+.input-button {
+  width: 100px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: 1px solid #000;
+}
